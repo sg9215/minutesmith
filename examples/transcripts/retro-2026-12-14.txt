@@ -1,0 +1,15 @@
+[09:02] Dana Okafor: Retro time. Quick round: what happened since the standup last Thursday?
+[09:10] Marco Silva: Good news and slow news. I've sent the security questionnaire to the vendor, so that one is closed.
+[09:20] Marco Silva: The gateway fee reconciliation is still open, I need another day on it.
+[09:26] Marco Silva: Also the payment provider asked for a new compliance form, that's blocking the December close.
+[09:35] Priya Raman: We agreed to move the retro slot to Thursdays, though I object to the new time, it collides with school pickup.
+[09:44] Dana Okafor: Noted, dissent recorded. Priya, can you finalize the offsite budget by tomorrow? Finance keeps asking.
+[09:52] Priya Raman: I will finalize the offsite budget by tomorrow, yes, and the changelog ships with the release train.
+[09:58] Wei Chen: Pipeline update from my side. The warehouse credentials landed, so the nightly runs are green again.
+[10:05] Wei Chen: I've verified the runbook draft with support, it reads well now.
+[10:12] Wei Chen: The incident postmortem is drafted but blocked on the blameless review facilitator, we're waiting on the People team.
+[10:20] Dana Okafor: Who owns the alert threshold tuning? That was due before the 14th.
+[10:28] Wei Chen: I need to tune them, the freeze makes it awkward. I'll deliver the thresholds by Friday.
+[10:36] Marco Silva: Dana, can you book the offsite venue before end of week? Deposits close Friday.
+[10:44] Dana Okafor: I'll book the venue by Friday then. One last question: are we still doing the holiday freeze deployment?
+[10:50] Dana Okafor: Decision: yes, freeze stands, we agreed on December 20 through January 2. Thanks all.

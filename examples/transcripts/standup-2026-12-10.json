@@ -1,0 +1,20 @@
+{
+  "meeting": "Meridian squad standup",
+  "segments": [
+    {"speaker": "Dana Okafor", "text": "Morning all. Agenda: launch status, the billing bug, offsite budget, and the vendor questionnaire. Let's keep it tight.", "start": 0.0, "end": 8.2},
+    {"speaker": "Priya Raman", "text": "Launch is blocked on the compliance review. They need the security questionnaire before we can proceed.", "start": 8.6, "end": 15.4},
+    {"speaker": "Dana Okafor", "text": "Right. Decision: we agreed to go with Postgres for the analytics store, so that's settled.", "start": 15.9, "end": 22.1},
+    {"speaker": "Marco Silva", "text": "I'll send the security questionnaire to the vendor by Friday.", "start": 22.5, "end": 27.0},
+    {"speaker": "Priya Raman", "text": "Marco, can you review the billing ledger before end of week? Finance needs it clean before the close.", "start": 27.4, "end": 34.6},
+    {"speaker": "Marco Silva", "text": "Sure, I can take that. Also I'm going to reconcile the payment gateway fees by 12/18.", "start": 34.9, "end": 41.3},
+    {"speaker": "Dana Okafor", "text": "Action item: Priya finalize the offsite budget by end of month. And I'll book the venue by December 22 so deposits clear in time.", "start": 41.8, "end": 51.9},
+    {"speaker": "Priya Raman", "text": "I object to the venue deposit timing, but I'll live with it if finance signs off. On my side, I will publish the changelog by next Friday.", "start": 52.3, "end": 62.7},
+    {"speaker": "Wei Chen", "text": "Two things. First, the data pipeline is waiting on the warehouse credentials, that's blocking the nightly runs. Second, who owns the migration runbook review?", "start": 63.1, "end": 76.5},
+    {"speaker": "Dana Okafor", "text": "@Wei you can own the runbook review, deliver it by January 5. And let's have the team write the incident postmortem in 3 days.", "start": 76.9, "end": 87.2},
+    {"speaker": "Wei Chen", "text": "Got it. One more question: do we still need the external audit this quarter?", "start": 87.6, "end": 92.9},
+    {"speaker": "Dana Okafor", "text": "We decided yes on the audit, budget is approved. What's the current failure rate on the billing endpoint?", "start": 93.3, "end": 101.1},
+    {"speaker": "Marco Silva", "text": "It's down to 0.4 percent. He should review the alert thresholds though, they're too noisy. I'll send the security questionnaire to the vendor by Friday.", "start": 101.5, "end": 111.7},
+    {"speaker": "Wei Chen", "text": "The thresholds are mine. I need to tune them before the 14th, otherwise pager fatigue will kill us during the freeze.", "start": 112.0, "end": 121.9},
+    {"speaker": "Dana Okafor", "text": "Final call: the release ships on the 14th, locked in. Thanks everyone.", "start": 122.3, "end": 127.5}
+  ]
+}
