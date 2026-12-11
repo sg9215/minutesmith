@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Engine selfcheck
+        run: python3 minutesmith.py --version
+      - name: Unit and adversarial tests
+        run: |
+          cd tests
+          python3 -m unittest discover -v
+
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Committed outputs regenerate byte-for-byte
+        run: |
+          cp -r examples/output /tmp/output-committed
+          bash examples/make-examples.sh > /dev/null
+          diff -r /tmp/output-committed examples/output
+          echo "replay: byte-identical"
+      - name: No leftover temp files in the tree
+        run: |
+          if find . -name '.msmith-*' | grep -q .; then
+            echo "stray temp files"; exit 1
+          fi
+          echo "clean"
+      - name: Poisoned fixture exits 2 with findings
+        run: |
+          set +e
+          python3 minutesmith.py compile \
+            examples/transcripts/board-review-2026-12-09.srt \
+            --date 2026-12-09 --out-dir /tmp/audit-out > /dev/null
+          rc=$?
+          set -e
+          if [ "$rc" -ne 2 ]; then
+            echo "expected exit 2 (findings), got $rc"; exit 1
+          fi
+          if ! grep -q "CRED-101" /tmp/audit-out/minutes.md; then
+            echo "expected CRED-101 finding in minutes"; exit 1
+          fi
+          if ! grep -q "INJ-103" /tmp/audit-out/minutes.md; then
+            echo "expected INJ-103 finding in minutes"; exit 1
+          fi
+          echo "poisoned fixture: exit 2 with CRED-101 and INJ-103 as documented"
+      - name: Ledger lifecycle determinism
+        run: |
+          touch /tmp/lifecycle.jsonl
+          python3 minutesmith.py ledger register /tmp/lifecycle.jsonl \
+            examples/output/standup/minutes.json > /dev/null
+          diff /tmp/lifecycle.jsonl examples/output/ledger/ledger.jsonl
+          echo "ledger replay: byte-identical"
