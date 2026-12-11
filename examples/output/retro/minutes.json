@@ -1,0 +1,156 @@
+{
+  "actions": [
+    {
+      "cite": "[S006 09:44] Dana Okafor",
+      "conf": "HIGH",
+      "deadline": "2026-12-15",
+      "deadline_notes": [],
+      "id": "MA-01",
+      "owner": "Priya Raman",
+      "text": "Priya, can you finalize the offsite budget by tomorrow?"
+    },
+    {
+      "cite": "[S007 09:52] Priya Raman",
+      "conf": "HIGH",
+      "deadline": "2026-12-15",
+      "deadline_notes": [],
+      "id": "MA-02",
+      "owner": "Priya Raman",
+      "text": "I will finalize the offsite budget by tomorrow, yes, and the changelog ships with the release train."
+    },
+    {
+      "cite": "[S010 10:12] Wei Chen",
+      "conf": "MEDIUM",
+      "deadline": null,
+      "deadline_notes": [],
+      "id": "MA-03",
+      "owner": "team",
+      "text": "The incident postmortem is drafted but blocked on the blameless review facilitator, we're waiting on the People team."
+    },
+    {
+      "cite": "[S012 10:28] Wei Chen",
+      "conf": "MEDIUM",
+      "deadline": null,
+      "deadline_notes": [],
+      "id": "MA-04",
+      "owner": "Wei Chen",
+      "text": "I need to tune them, the freeze makes it awkward."
+    },
+    {
+      "cite": "[S012 10:28] Wei Chen",
+      "conf": "HIGH",
+      "deadline": "2026-12-18",
+      "deadline_notes": [],
+      "id": "MA-05",
+      "owner": "Wei Chen",
+      "text": "I'll deliver the thresholds by Friday."
+    },
+    {
+      "cite": "[S013 10:36] Marco Silva",
+      "conf": "HIGH",
+      "deadline": "2026-12-18",
+      "deadline_notes": [],
+      "id": "MA-06",
+      "owner": "Dana Okafor",
+      "text": "Dana, can you book the offsite venue before end of week?"
+    },
+    {
+      "cite": "[S014 10:44] Dana Okafor",
+      "conf": "HIGH",
+      "deadline": "2026-12-18",
+      "deadline_notes": [],
+      "id": "MA-07",
+      "owner": "Dana Okafor",
+      "text": "I'll book the venue by Friday then."
+    }
+  ],
+  "blockers": [
+    {
+      "cite": "[S010 10:12] Wei Chen",
+      "id": "B-01",
+      "text": "The incident postmortem is drafted but blocked on the blameless review facilitator, we're waiting on the People team."
+    }
+  ],
+  "date": "2026-12-14",
+  "decisions": [
+    {
+      "cite": "[S005 09:35] Priya Raman",
+      "dissent": true,
+      "id": "D-01",
+      "text": "We agreed to move the retro slot to Thursdays, though I object to the new time, it collides with school pickup."
+    },
+    {
+      "cite": "[S015 10:50] Dana Okafor",
+      "dissent": false,
+      "id": "D-02",
+      "text": "Decision: yes, freeze stands, we agreed on December 20 through January 2."
+    }
+  ],
+  "duplicates": [],
+  "engine": "minutesmith",
+  "flags": [],
+  "meeting_id": "retro-2026-12-14",
+  "questions": [
+    {
+      "cite": "[S001 09:02] Dana Okafor",
+      "id": "Q-01",
+      "text": "Quick round: what happened since the standup last Thursday?"
+    },
+    {
+      "cite": "[S006 09:44] Dana Okafor",
+      "id": "Q-02",
+      "text": "Priya, can you finalize the offsite budget by tomorrow?"
+    },
+    {
+      "cite": "[S011 10:20] Dana Okafor",
+      "id": "Q-03",
+      "text": "Who owns the alert threshold tuning?"
+    },
+    {
+      "cite": "[S013 10:36] Marco Silva",
+      "id": "Q-04",
+      "text": "Dana, can you book the offsite venue before end of week?"
+    },
+    {
+      "cite": "[S014 10:44] Dana Okafor",
+      "id": "Q-05",
+      "text": "One last question: are we still doing the holiday freeze deployment?"
+    }
+  ],
+  "source": "retro-2026-12-14.txt",
+  "speakers": [
+    {
+      "name": "Dana Okafor",
+      "utterance_share_pct": 33.3,
+      "utterances": 5
+    },
+    {
+      "name": "Marco Silva",
+      "utterance_share_pct": 26.7,
+      "utterances": 4
+    },
+    {
+      "name": "Priya Raman",
+      "utterance_share_pct": 13.3,
+      "utterances": 2
+    },
+    {
+      "name": "Wei Chen",
+      "utterance_share_pct": 26.7,
+      "utterances": 4
+    }
+  ],
+  "stats": {
+    "duration_seconds": null,
+    "has_durations": false,
+    "has_timestamps": true,
+    "longest_monologue": {
+      "speaker": "Marco Silva",
+      "utterances": 3
+    },
+    "speaker_count": 4,
+    "utterances": 15
+  },
+  "version": "1.0.0",
+  "weak": []
+}
