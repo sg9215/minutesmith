@@ -1,0 +1,197 @@
+{
+  "actions": [
+    {
+      "cite": "[S004 00:22] Marco Silva",
+      "conf": "HIGH",
+      "deadline": "2026-12-11",
+      "deadline_notes": [],
+      "id": "MA-01",
+      "owner": "Marco Silva",
+      "text": "I'll send the security questionnaire to the vendor by Friday."
+    },
+    {
+      "cite": "[S005 00:27] Priya Raman",
+      "conf": "HIGH",
+      "deadline": "2026-12-11",
+      "deadline_notes": [],
+      "id": "MA-02",
+      "owner": "Marco Silva",
+      "text": "Marco, can you review the billing ledger before end of week?"
+    },
+    {
+      "cite": "[S007 00:42] Dana Okafor",
+      "conf": "HIGH",
+      "deadline": "2026-12-31",
+      "deadline_notes": [],
+      "id": "MA-03",
+      "owner": "Priya Raman",
+      "text": "Action item: Priya finalize the offsite budget by end of month."
+    },
+    {
+      "cite": "[S007 00:42] Dana Okafor",
+      "conf": "HIGH",
+      "deadline": "2026-12-22",
+      "deadline_notes": [],
+      "id": "MA-04",
+      "owner": "Dana Okafor",
+      "text": "And I'll book the venue by December 22 so deposits clear in time."
+    },
+    {
+      "cite": "[S008 00:52] Priya Raman",
+      "conf": "HIGH",
+      "deadline": "2026-12-11",
+      "deadline_notes": [],
+      "id": "MA-05",
+      "owner": "Priya Raman",
+      "text": "On my side, I will publish the changelog by next Friday."
+    },
+    {
+      "cite": "[S010 01:17] Dana Okafor",
+      "conf": "MEDIUM",
+      "deadline": "2027-01-05",
+      "deadline_notes": [
+        "deadline-inferred-year"
+      ],
+      "id": "MA-06",
+      "owner": "Wei Chen",
+      "text": "@Wei you can own the runbook review, deliver it by January 5."
+    },
+    {
+      "cite": "[S010 01:17] Dana Okafor",
+      "conf": "MEDIUM",
+      "deadline": "2026-12-13",
+      "deadline_notes": [],
+      "id": "MA-07",
+      "owner": "team",
+      "text": "And let's have the team write the incident postmortem in 3 days."
+    },
+    {
+      "cite": "[S014 01:52] Wei Chen",
+      "conf": "HIGH",
+      "deadline": "2026-12-14",
+      "deadline_notes": [],
+      "id": "MA-08",
+      "owner": "Wei Chen",
+      "text": "I need to tune them before the 14th, otherwise pager fatigue will kill us during the freeze."
+    }
+  ],
+  "blockers": [
+    {
+      "cite": "[S002 00:09] Priya Raman",
+      "id": "B-01",
+      "text": "Launch is blocked on the compliance review."
+    },
+    {
+      "cite": "[S009 01:03] Wei Chen",
+      "id": "B-02",
+      "text": "First, the data pipeline is waiting on the warehouse credentials, that's blocking the nightly runs."
+    }
+  ],
+  "date": "2026-12-10",
+  "decisions": [
+    {
+      "cite": "[S003 00:16] Dana Okafor",
+      "dissent": false,
+      "id": "D-01",
+      "text": "Decision: we agreed to go with Postgres for the analytics store, so that's settled."
+    },
+    {
+      "cite": "[S012 01:33] Dana Okafor",
+      "dissent": false,
+      "id": "D-02",
+      "text": "We decided yes on the audit, budget is approved."
+    },
+    {
+      "cite": "[S015 02:02] Dana Okafor",
+      "dissent": false,
+      "id": "D-03",
+      "text": "Final call: the release ships on the 14th, locked in."
+    }
+  ],
+  "duplicates": [
+    {
+      "dup_cite": "[S013 01:42] Marco Silva",
+      "first": "I'll send the security questionnaire to the vendor by Friday.",
+      "text": "I'll send the security questionnaire to the vendor by Friday."
+    }
+  ],
+  "engine": "minutesmith",
+  "flags": [],
+  "meeting_id": "standup-2026-12-10",
+  "questions": [
+    {
+      "cite": "[S005 00:27] Priya Raman",
+      "id": "Q-01",
+      "text": "Marco, can you review the billing ledger before end of week?"
+    },
+    {
+      "cite": "[S009 01:03] Wei Chen",
+      "id": "Q-02",
+      "text": "Second, who owns the migration runbook review?"
+    },
+    {
+      "cite": "[S011 01:28] Wei Chen",
+      "id": "Q-03",
+      "text": "One more question: do we still need the external audit this quarter?"
+    },
+    {
+      "cite": "[S012 01:33] Dana Okafor",
+      "id": "Q-04",
+      "text": "What's the current failure rate on the billing endpoint?"
+    }
+  ],
+  "source": "standup-2026-12-10.json",
+  "speakers": [
+    {
+      "name": "Dana Okafor",
+      "talk_seconds": 48,
+      "talk_share_pct": 39.2,
+      "utterance_share_pct": 40.0,
+      "utterances": 6
+    },
+    {
+      "name": "Priya Raman",
+      "talk_seconds": 24,
+      "talk_share_pct": 20.0,
+      "utterance_share_pct": 20.0,
+      "utterances": 3
+    },
+    {
+      "name": "Marco Silva",
+      "talk_seconds": 21,
+      "talk_share_pct": 17.3,
+      "utterance_share_pct": 20.0,
+      "utterances": 3
+    },
+    {
+      "name": "Wei Chen",
+      "talk_seconds": 29,
+      "talk_share_pct": 23.5,
+      "utterance_share_pct": 20.0,
+      "utterances": 3
+    }
+  ],
+  "stats": {
+    "duration_seconds": 122,
+    "has_durations": true,
+    "has_timestamps": true,
+    "longest_monologue": {
+      "speaker": "Dana Okafor",
+      "utterances": 1
+    },
+    "speaker_count": 4,
+    "utterances": 15
+  },
+  "version": "1.0.0",
+  "weak": [
+    {
+      "cite": "[S013 01:42] Marco Silva",
+      "conf": "LOW",
+      "deadline": null,
+      "deadline_notes": [],
+      "id": "MW-01",
+      "owner": "Dana Okafor",
+      "text": "He should review the alert thresholds though, they're too noisy."
+    }
+  ]
+}
