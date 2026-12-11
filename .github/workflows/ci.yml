@@ -66,5 +66,17 @@ jobs:
           touch /tmp/lifecycle.jsonl
           python3 minutesmith.py ledger register /tmp/lifecycle.jsonl \
             examples/output/standup/minutes.json > /dev/null
+          # the rollup exits 2 (findings: completions + overdue) - expected
+          set +e
+          python3 minutesmith.py ledger rollup /tmp/lifecycle.jsonl \
+            examples/transcripts/retro-2026-12-14.txt --date 2026-12-14 \
+            --out-dir /tmp/rollup-out --write > /dev/null
+          rc=$?
+          set -e
+          if [ "$rc" -ne 2 ]; then
+            echo "expected rollup exit 2, got $rc"; exit 1
+          fi
           diff /tmp/lifecycle.jsonl examples/output/ledger/ledger.jsonl
-          echo "ledger replay: byte-identical"
+          diff /tmp/rollup-out/rollup.md examples/output/ledger/rollup.md
+          diff /tmp/rollup-out/rollup.json examples/output/ledger/rollup.json
+          echo "ledger lifecycle: byte-identical end to end"
